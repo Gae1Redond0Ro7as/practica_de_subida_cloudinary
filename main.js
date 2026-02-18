@@ -1,5 +1,5 @@
-const CLOUD_NAME = "tu_cloud_name";   
-const PRESET = "tu_unsigned_preset";   
+const CLOUD_NAME = "df3hj76ey";   
+const PRESET = "trabajo";   
 
 document.addEventListener("load", () => {
   const dropZone  = document.getElementById("dropZone");
