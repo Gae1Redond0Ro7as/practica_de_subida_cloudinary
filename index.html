@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Practica Cloudinary</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css">
+</head>
+<body>
+
+    <header class="bg-blue-800 text-white">
+        <div class="container mx-auto flex justify-between items-center p-4">
+            <span class="font-semibold text-3xl">Cloudinary</span>
+        </div>
+    </header>
+
+    <main class="container mx-auto p-4">
+        <h1 class="text-4xl font-bold mb-4">Subir imagen a Cloudinary</h1>
+        <p class="text-lg mb-6">Selecciona una imagen para subirla a la nube y obtener su URL publica</p>
+
+        <input type="file" id="fileInput" accept="image/*" hidden>
+
+        <div id="dropZone" class="drop-zone">
+            <p>Haz clic para seleccionar imagen</p>
+            <img id="preview" src="" style="width: 200px; display:none; margin-top: 12px;">
+        </div>
+
+        <div style="margin: 18px; text-align: center;">
+            <button id="btnUpload" disabled>Subir a Cloudinary</button>
+        </div>
+
+        <p id="estado" class="text-center text-gray-500" style="display:none;">Subiendo archivos</p>
+
+        <div id="resultado" style="display:none;" class="mt-4 text-center">
+            <p class="text-green-600 font-semibold text-lg">Imagen subida satisfactoriamente</p>
+            <img id="imagenSubida" src="" alt="Imagen subida" class="mx-auto mt-3 rounded" style="max-width: 400px;">
+            <p class="mt-2">
+                <a id="urlImagen" href="#" target="_blank" class="text-blue-600 underline break-all">Ver imagen en Cloudinary</a>
+            </p>
+        </div>
+
+    </main>
+
+    <footer class="bg-gray-800 text-white text-center p-4 mt-8">
+        <p>&copy; 2025 Cloudinary - Aplicaciones Web Orientadas a Servicios</p>
+    </footer>
+
+    <script src="main.js" defer></script>
+</body>
+</html>
